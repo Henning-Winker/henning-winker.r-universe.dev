@@ -18,5 +18,13 @@
   {
     "package": "mmsyFM",
     "url": "https://github.com/Henning-Winker/mmsyFM"
+  },
+  {
+    "package": "JARA2",
+    "url": "https://github.com/Henning-Winker/JARA2"
+  },
+  {
+    "package": "casimir",
+    "url": "https://github.com/Henning-Winker/casimir"
   }
 ]
