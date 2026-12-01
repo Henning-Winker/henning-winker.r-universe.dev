@@ -3,8 +3,9 @@
 [![R-universe status](https://henning-winker.r-universe.dev/badges/:registry)](https://github.com/r-universe/henning-winker)
 [![Packages](https://henning-winker.r-universe.dev/badges/:total)](https://henning-winker.r-universe.dev/)
 
-R packages for fisheries stock assessment, simulation and harvest strategy
-evaluation, developed for capacity-building and training courses.
+R packages for fisheries stock assessment, population trend analysis, simulation
+and harvest strategy evaluation, developed for capacity-building and training
+courses.
 
 Packages are built automatically for **Windows, macOS and Linux** at
 <https://henning-winker.r-universe.dev>. You install ready-made binaries with
@@ -25,7 +26,7 @@ repos <- c(
 )
 
 install.packages(
-  c("JABBA3", "FLicc", "cpueTargeting", "FLOSS", "mmsyFM"),
+  c("JABBA3", "JARA2", "FLicc", "cpueTargeting", "FLOSS", "mmsyFM", "casimir"),
   repos = repos
 )
 ```
@@ -42,7 +43,7 @@ To install just one package, replace the vector with its name, e.g.
 
 ## Packages
 
-### [JABBA3](https://henning-winker.r-universe.dev/JABBA3) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/JABBA3)
+### [JABBA3](https://henning-winker.r-universe.dev/JABBA3) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/JABBA3) &nbsp;·&nbsp; [User guide](https://henning-winker.github.io/JABBA3/)
 **Bayesian state-space surplus production models in RTMB.**
 The next generation of JABBA (Just Another Bayesian Biomass Assessment). Fits
 state-space surplus production models in well under a second, with full
@@ -50,13 +51,24 @@ posteriors via `tmbstan` (NUTS) when needed. Inputs and outputs follow FLR
 conventions for use with `ggplotFL`, `FLRef` and `mse`, and helpers convert
 classic JABBA inputs.
 
-### [FLicc](https://henning-winker.r-universe.dev/FLicc) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/FLicc)
+### [JARA2](https://henning-winker.r-universe.dev/JARA2) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/JARA2) &nbsp;·&nbsp; [User guide](https://henning-winker.github.io/JARA2/)
+**State-space population trend analysis for IUCN Red List assessments in RTMB.**
+The next generation of JARA (Just Another Red-list Assessment). Fits a random
+walk with drift to relative indices, census counts or mixed trends in about a
+second, and turns the change over three generations into IUCN category
+probabilities (criteria A1-A4, with uncertainty in generation length). Adds
+time blocks with break effects, STARS change-point screening, joint indicators
+across stocks, OSA residuals, retrospective Red List status and hindcasting,
+with JABBA3-style graphics. Takes data frames, `FLIndices` and JABBA/JABBA3
+inputs.
+
+### [FLicc](https://henning-winker.r-universe.dev/FLicc) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/FLicc) &nbsp;·&nbsp; [User guide](https://henning-winker.github.io/FLicc/FLicc_user_guide.html) &nbsp;·&nbsp; [Intro vignette](https://henning-winker.github.io/FLicc/FLicc_intro_vignette.html)
 **Length-interval catch-curve models in TMB.**
 FLR-friendly implementation of equilibrium multi-gear length-interval
 catch-curve models, inspired by `fishblicc`, for data-limited assessment from
 length-frequency data.
 
-### [cpueTargeting](https://henning-winker.r-universe.dev/cpueTargeting) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/cpueTargeting)
+### [cpueTargeting](https://henning-winker.r-universe.dev/cpueTargeting) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/cpueTargeting) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/cpueTargeting/) &nbsp;·&nbsp; [Real-data guide](https://henning-winker.github.io/cpueTargeting/real-data-guide.html) &nbsp;·&nbsp; [Logbook OM guide](https://henning-winker.github.io/cpueTargeting/logbook-om-guide.html)
 **Simulators and tools for CPUE targeting and standardization.**
 Multispecies operating models for exploring spatial and vertical targeting
 (including longline hook-depth by hooks-between-floats), plus a step-by-step
@@ -64,7 +76,7 @@ toolbox for real catch and effort data: formatting, species curves, fleet and
 catch-composition exploration, habitat-based subsetting, and targeting
 covariates via PCA and clustering of fishing tactics.
 
-### [FLOSS](https://henning-winker.r-universe.dev/FLOSS) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/FLOSS) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/FLOSS/)
+### [FLOSS](https://henning-winker.r-universe.dev/FLOSS) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/FLOSS) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/FLOSS/) &nbsp;·&nbsp; [User guide](https://henning-winker.github.io/FLOSS/articles/floss-02-user-guide.html)
 **FL Operating model and Sampling Simulator.**
 Builds multi-fleet, multi-species age-structured operating models from
 life-history parameters, selectivity, catchability and a target MSY, and
@@ -72,12 +84,21 @@ generates the data such fisheries produce: catch, effort, CPUE, survey
 indices, length frequencies and biological samples. Designed for trainers who
 need realistic example datasets with a known truth.
 
-### [mmsyFM](https://henning-winker.r-universe.dev/mmsyFM) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/mmsyFM)
+### [mmsyFM](https://henning-winker.r-universe.dev/mmsyFM) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/mmsyFM) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/mmsyFM/)
 **Multispecies MSY fleet model for mixed-fishery harvest strategies.**
 Simulates fleet segments allocating fishing days across métiers by expected
 profit, on top of surplus-production stocks. Finds multispecies MSY subject to
 a safeguard for every stock, and tunes and tests effort- and closure-based
 harvest strategies with assessment and implementation error.
+
+### [casimir](https://henning-winker.r-universe.dev/casimir) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/casimir) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/casimir/) &nbsp;·&nbsp; [User guide](https://henning-winker.github.io/casimir/articles/casimir-02-user-guide.html)
+**Catch sampling inference methods: a catch estimator simulator for training.**
+Simulates a small-scale fishery with known landings (from the logbook
+simulator of `cpueTargeting`), lets trainees design a stratified multi-stage
+landing-site survey, draw samples with optional planted field problems, raise
+them to catch per species with the FAO training estimators, and compare
+designs by bias, precision and cost. Includes a `shiny` app with a hide-truth
+switch for trainers.
 
 ---
 

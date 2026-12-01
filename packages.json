@@ -4,6 +4,10 @@
     "url": "https://github.com/Henning-Winker/JABBA3"
   },
   {
+    "package": "JARA2",
+    "url": "https://github.com/Henning-Winker/JARA2"
+  },
+  {
     "package": "FLicc",
     "url": "https://github.com/Henning-Winker/FLicc"
   },
@@ -18,10 +22,6 @@
   {
     "package": "mmsyFM",
     "url": "https://github.com/Henning-Winker/mmsyFM"
-  },
-  {
-    "package": "JARA2",
-    "url": "https://github.com/Henning-Winker/JARA2"
   },
   {
     "package": "casimir",
