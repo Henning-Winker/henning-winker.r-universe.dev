@@ -12,6 +12,10 @@
     "url": "https://github.com/Henning-Winker/FLicc"
   },
   {
+    "package": "FLiccApp",
+    "url": "https://github.com/sschirico/FLiccApp"
+  },
+  {
     "package": "cpueTargeting",
     "url": "https://github.com/Henning-Winker/cpueTargeting"
   },

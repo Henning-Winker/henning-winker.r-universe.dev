@@ -26,7 +26,7 @@ repos <- c(
 )
 
 install.packages(
-  c("JABBA3", "JARA2", "FLicc", "cpueTargeting", "FLOSS", "mmsyFM", "casimir"),
+  c("JABBA3", "JARA2", "FLicc", "FLiccApp", "cpueTargeting", "FLOSS", "mmsyFM", "casimir"),
   repos = repos
 )
 ```
@@ -67,6 +67,15 @@ inputs.
 FLR-friendly implementation of equilibrium multi-gear length-interval
 catch-curve models, inspired by `fishblicc`, for data-limited assessment from
 length-frequency data.
+
+### [FLiccApp](https://henning-winker.r-universe.dev/FLiccApp) &nbsp;·&nbsp; [GitHub](https://github.com/sschirico/FLiccApp) &nbsp;·&nbsp; [Website](https://sschirico.github.io/FLiccApp/) &nbsp;·&nbsp; [User guide](https://sschirico.github.io/FLiccApp/articles/fliccapp-02-user-guide.html)
+**Shiny app for FLicc length-based assessment.**
+A step-by-step app on top of FLicc: load length compositions by gear and year,
+enter life history, set selectivity and catch shares, fit and check the model,
+compare runs and ensembles, and read the spawning potential ratio (SPR), F
+relative to the SPR target and length-based indicators. Every step calls an
+FLicc function, so a run can be repeated in a script. Start it with
+`FLiccApp::run_app()`. By Sophia Chirico and Henning Winker.
 
 ### [cpueTargeting](https://henning-winker.r-universe.dev/cpueTargeting) &nbsp;·&nbsp; [GitHub](https://github.com/Henning-Winker/cpueTargeting) &nbsp;·&nbsp; [Website](https://henning-winker.github.io/cpueTargeting/) &nbsp;·&nbsp; [Real-data guide](https://henning-winker.github.io/cpueTargeting/real-data-guide.html) &nbsp;·&nbsp; [Logbook OM guide](https://henning-winker.github.io/cpueTargeting/logbook-om-guide.html)
 **Simulators and tools for CPUE targeting and standardization.**
