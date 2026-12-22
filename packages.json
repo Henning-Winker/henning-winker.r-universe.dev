@@ -34,5 +34,13 @@
   {
     "package": "casimir",
     "url": "https://github.com/Henning-Winker/casimir"
+  },
+  {
+    "package": "FLacc",
+    "url": "https://github.com/Henning-Winker/FLacc"
+  },
+  {
+    "package": "FLaccApp",
+    "url": "https://github.com/Henning-Winker/FLaccApp"
   }
 ]
