@@ -42,5 +42,9 @@
   {
     "package": "FLaccApp",
     "url": "https://github.com/Henning-Winker/FLaccApp"
+  },
+  {
+    "package": "ss3diags2",
+    "url": "https://github.com/Henning-Winker/ss3diags2"
   }
 ]
